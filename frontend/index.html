@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математический тренажёр</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Фильтры чисел -->
+        <div class="filters-section">
+            <h3>Выбери числа для тренировки:</h3>
+            <div class="number-filters">
+                <button class="filter-btn" data-number="3">3</button>
+                <button class="filter-btn" data-number="4">4</button>
+                <button class="filter-btn" data-number="5">5</button>
+                <button class="filter-btn" data-number="6">6</button>
+                <button class="filter-btn" data-number="7">7</button>
+                <button class="filter-btn" data-number="8">8</button>
+                <button class="filter-btn" data-number="9">9</button>
+            </div>
+            <div class="operation-selector">
+                <label>Операция:</label>
+                <select id="operation-select">
+                    <option value="multiply">Умножение</option>
+                    <option value="divide" disabled>Деление (в разработке)</option>
+                    <option value="both" disabled>Оба (в разработке)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Таймер -->
+        <div class="timer-section">
+            <label class="timer-toggle">
+                <input type="checkbox" id="timer-enabled">
+                <span>Таймер</span>
+            </label>
+            <div class="timer-controls" id="timer-controls" style="display: none;">
+                <label>Время: <span id="timer-value">5</span> сек</label>
+                <input type="range" id="timer-slider" min="2" max="10" value="5">
+            </div>
+            <div class="timer-display" id="timer-display" style="display: none;">
+                <div class="timer-bar-wrap">
+                    <div class="timer-bar" id="timer-bar"></div>
+                </div>
+                <div class="timer-seconds" id="timer-seconds">5</div>
+            </div>
+        </div>
+
+        <!-- Карточка с примером -->
+        <div class="example-card" id="example-card">
+            <div class="expression" id="expression">Загрузка...</div>
+        </div>
+
+        <!-- Варианты ответов -->
+        <div class="options-section" id="options-section">
+            <!-- Кнопки с вариантами будут здесь -->
+        </div>
+
+        <!-- Кнопка ответа -->
+        <button class="submit-btn" id="submit-btn" disabled>Ответить</button>
+
+        <!-- Счётчики -->
+        <div class="stats-display">
+            <div class="streak-counter">
+                <span>🔥 Серия:</span>
+                <span id="streak-count">0</span>
+            </div>
+            <div class="score-counter">
+                <span>Правильно:</span>
+                <span id="correct-count">0</span>
+                <span>/</span>
+                <span id="total-count">0</span>
+            </div>
+        </div>
+
+        <!-- Результат -->
+        <div class="result-display" id="result-display" style="display: none;">
+            <span class="result-icon" id="result-icon"></span>
+        </div>
+
+        <!-- Ссылка на панель родителя -->
+        <div class="parent-link">
+            <a href="/parent">👨‍👩‍👧 Панель родителя</a>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/timer.js"></script>
+</body>
+</html>

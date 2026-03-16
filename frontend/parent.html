@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель родителя — Математический тренажёр</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container parent-container">
+        <h1>👨‍👩‍👧 Панель родителя</h1>
+        
+        <div class="back-link">
+            <a href="/">← Вернуться к тренажёру</a>
+        </div>
+
+        <!-- Настройки поощрений -->
+        <section class="settings-section">
+            <h2>Настройки поощрений</h2>
+            <div class="reward-levels" id="reward-levels">
+                <!-- Уровни поощрений будут здесь -->
+            </div>
+            <div class="sound-setting">
+                <label>
+                    <input type="checkbox" id="sound-enabled">
+                    Звуковые эффекты
+                </label>
+            </div>
+            <button class="save-btn" id="save-settings">Сохранить настройки</button>
+        </section>
+
+        <!-- Фильтр дат -->
+        <section class="date-filter-section">
+            <h2>Статистика</h2>
+            <div class="date-filters">
+                <div class="date-field">
+                    <label for="date-from">С:</label>
+                    <input type="date" id="date-from">
+                </div>
+                <div class="date-field">
+                    <label for="date-to">По:</label>
+                    <input type="date" id="date-to">
+                </div>
+                <button class="filter-btn" id="apply-filter">Применить</button>
+            </div>
+        </section>
+
+        <!-- Основная статистика -->
+        <section class="stats-overview">
+            <div class="stat-card">
+                <h3>Всего примеров</h3>
+                <div class="stat-value" id="total-examples">0</div>
+            </div>
+            <div class="stat-card correct">
+                <h3>Правильно</h3>
+                <div class="stat-value" id="correct-count">0</div>
+                <div class="stat-percent" id="correct-percent">0%</div>
+            </div>
+            <div class="stat-card incorrect">
+                <h3>Неправильно</h3>
+                <div class="stat-value" id="incorrect-count">0</div>
+                <div class="stat-percent" id="incorrect-percent">0%</div>
+            </div>
+            <div class="stat-card">
+                <h3>Лучшая серия</h3>
+                <div class="stat-value" id="best-streak">0</div>
+            </div>
+        </section>
+
+        <!-- Время ответа -->
+        <section class="time-stats">
+            <h3>Среднее время ответа</h3>
+            <div class="time-cards">
+                <div class="time-card correct">
+                    <span class="label">Правильных:</span>
+                    <span class="value" id="avg-time-correct">0</span> сек
+                </div>
+                <div class="time-card incorrect">
+                    <span class="label">Неправильных:</span>
+                    <span class="value" id="avg-time-incorrect">0</span> сек
+                </div>
+            </div>
+        </section>
+
+        <!-- Распределение по числам -->
+        <section class="factor-distribution">
+            <h3>Распределение по числам</h3>
+            <table class="distribution-table">
+                <thead>
+                    <tr>
+                        <th>Число</th>
+                        <th>Правильно</th>
+                        <th>Неправильно</th>
+                        <th>Всего</th>
+                    </tr>
+                </thead>
+                <tbody id="distribution-body">
+                    <!-- Данные будут здесь -->
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="js/parent.js"></script>
+</body>
+</html>

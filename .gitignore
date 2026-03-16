@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.env
+venv/
+env/
+
+# База данных
+backend/math_trainer.db
+
+# Node.js
+node_modules/
+
+# Скриншоты Playwright (временные файлы тестирования)
+screenshot_*.png
+ss_*.png
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
